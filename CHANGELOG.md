@@ -1,5 +1,8 @@
 # Registro delle pubblicazioni
 
+## v9 – 14/11/2026
+- Schede dei cani in Esposizioni: foto allineate alla stessa altezza e titoli più compatti
+
 ## v8 – 13/11/2026
 - Etichette dei cani e dei cuccioli più piccole: stato (es. Non disponibile) sulla stessa riga delle altre
 
