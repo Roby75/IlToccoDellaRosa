@@ -1,5 +1,8 @@
 # Registro delle pubblicazioni
 
+## v10 – 17/11/2026
+- Cuccioli: Gastone (pelo lungo, Non disponibile) accanto a Pippo, con video di 20 secondi
+
 ## v9 – 14/11/2026
 - Schede dei cani in Esposizioni: foto allineate alla stessa altezza e titoli più compatti
 

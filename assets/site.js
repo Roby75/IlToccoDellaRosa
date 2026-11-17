@@ -142,6 +142,10 @@
     if (file) return '<div class="petalo"><img src="foto/' + esc(file) + '" alt="' + esc(alt) + '" loading="lazy"></div>';
     return '<div class="petalo foto-vuota"><div>' + ICONA_ROSA + "Foto in arrivo</div></div>";
   }
+  // video di un cucciolo: tutta l'inquadratura visibile (nessun ritaglio), stessa misura delle foto
+  function videoCucciolo(c) {
+    return '<div class="petalo video-cucciolo"><video src="foto/' + esc(c.video) + '" controls muted playsinline preload="metadata" aria-label="Video di ' + esc(c.nome) + '"></video></div>';
+  }
   function scheda(c, cucciolo) {
     var pelo = c.pelo === "PC" ? "Pelo corto" : c.pelo === "PL" ? "Pelo lungo" : "";
     var sesso = c.sesso === "F" ? (cucciolo ? "Femmina" : "Fattrice") : (cucciolo ? "Maschio" : "Stallone");
@@ -154,7 +158,7 @@
     if (c.dna) righe += "<dt>DNA</dt><dd>Depositato ENCI</dd>";
     if (c.titoli && c.titoli.length) righe += "<dt>Titoli</dt><dd>" + c.titoli.map(esc).join("<br>") + "</dd>";
     var stato = c.stato ? '<span class="etichetta ' + (c.stato === "Disponibile" ? "ok" : c.stato === "Prenotato" ? "pr" : c.stato === "Non disponibile" ? "nd" : "") + '">' + esc(c.stato) + "</span>" : "";
-    return '<article class="cane">' + foto(c.foto, c.nome) + (c.credito ? '<p class="credito">' + esc(c.credito) + "</p>" : "") + (c.didascalia ? '<p class="credito">' + esc(c.didascalia) + "</p>" : "") +
+    return '<article class="cane">' + (c.video ? videoCucciolo(c) : foto(c.foto, c.nome)) +(c.credito ? '<p class="credito">' + esc(c.credito) + "</p>" : "") + (c.didascalia ? '<p class="credito">' + esc(c.didascalia) + "</p>" : "") +
       '<div class="corpo"><div class="etichette"><span class="etichetta ' + (c.sesso === "F" ? "f" : "m") + '">' + sesso + "</span>" +
       (pelo ? '<span class="etichetta">' + pelo + "</span>" : "") + stato + "</div>" +
       "<h3>" + esc(c.pedigree || c.nome || "Cucciolo") + "</h3>" + (c.pedigree ? '<p class="detto">' + (c.sesso === "F" ? "detta " : "detto ") + esc(c.nome) + "</p>" : "") + "<dl>" + righe + "</dl>" +
