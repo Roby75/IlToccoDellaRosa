@@ -34,7 +34,7 @@ window.CANI = [
    { nome: "Rosa", sesso: "F", nascita: "10/01/2027", pelo: "PL", colore: "Crema", madre: "Klara", padre: "King", stato: "Disponibile", foto: "rosa.jpg" },
    stato: "Disponibile" oppure "Prenotato". Se la lista è vuota il sito mostra il messaggio della lista d'attesa. */
 window.CUCCIOLI = [
-  { nome: "Pippo", pedigree: "Il Tocco della Rosa Pippo-PC", sesso: "M", nascita: "", pelo: "PC", colore: "Fulvo", madre: "Il Tocco della Rosa Olivia-PC", padre: "The Greatest Showman-PC La Casa dei Giganti", origine: "Nato da noi", stato: "Non disponibile", didascalia: "Non disponibile al momento", foto: ["cuccioli/pippo-1.jpg", "cuccioli/pippo-2.jpg"], nota: "Pippo è un maschietto fulvo, a pelo corto, figlio di Olivia e Show. Al momento non è disponibile." },
+  { nome: "Pippo", pedigree: "Il Tocco della Rosa Pippo-PC", sesso: "M", nascita: "03/11/2026", pelo: "PC", colore: "Fulvo", madre: "Il Tocco della Rosa Olivia-PC", padre: "The Greatest Showman-PC La Casa dei Giganti", origine: "Nato da noi", stato: "Non disponibile", didascalia: "Non disponibile al momento", foto: ["cuccioli/pippo-1.jpg", "cuccioli/pippo-2.jpg"], nota: "Pippo è un maschietto fulvo, a pelo corto, figlio di Olivia e Show. Al momento non è disponibile." },
   { nome: "Gastone", pedigree: "Il Tocco della Rosa Gastone", sesso: "M", nascita: "17/11/2026", pelo: "PL", colore: "Fulvo e bianco", madre: "Il Tocco della Rosa Bia la Sfida della Magia", padre: "Xavier Radostnii Angelgrad", origine: "Nato da noi", stato: "Non disponibile", didascalia: "Non disponibile al momento", foto: ["cuccioli/gastone-1.jpg"], video: "cuccioli/gastone-20s.mp4", nota: "Gastone è nato il 17/11/2026, figlio di Bia e Mario. Al momento non è disponibile." }
 ];
 
