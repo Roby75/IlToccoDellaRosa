@@ -1,5 +1,8 @@
 # Registro delle pubblicazioni
 
+## v11 – 22/11/2026
+- Grafica più sobria: sfondo con rose e petali più leggeri, etichette in frase normale e in rosa, 'della Rosa' in tondo, banner senza sfumatura viola
+
 ## v10 – 17/11/2026
 - Cuccioli: Gastone (pelo lungo, Non disponibile) accanto a Pippo, con video di 20 secondi
 
