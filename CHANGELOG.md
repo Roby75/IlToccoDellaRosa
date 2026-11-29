@@ -1,5 +1,8 @@
 # Registro delle pubblicazioni
 
+## v13 – 29/11/2026
+- Leda: DNA depositato in ENCI; Mario: mantello Crema
+
 ## v12 – 29/11/2026
 - Bia: mantello crema e bianco, come ENCI
 
