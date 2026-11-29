@@ -1,5 +1,8 @@
 # Registro delle pubblicazioni
 
+## v12 – 29/11/2026
+- Bia: mantello crema e bianco, come ENCI
+
 ## v11 – 22/11/2026
 - Grafica più sobria: sfondo con rose e petali più leggeri, etichette in frase normale e in rosa, 'della Rosa' in tondo, banner senza sfumatura viola
 
