@@ -1,5 +1,8 @@
 # Registro delle pubblicazioni
 
+## v14 – 30/11/2026
+- Cuccioli: Gastone ora si chiama Hurley
+
 ## v13 – 29/11/2026
 - Leda: DNA depositato in ENCI; Mario: mantello Crema
 
