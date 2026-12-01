@@ -85,8 +85,11 @@ window.GALLERIA = [
 window.ESPOSITORI_ORDINE = ["King", "Gino", "Show"];
 /* Cani esposti con noi che non sono in allevamento: nome completo e titoli da mostrare */
 window.ESPOSITORI = {
-  "Gino": { nome: "Il Tocco della Rosa Gino-PL", titoli: ["Campione Estero", "Campione Italiano", "Campione Internazionale"] },
+  "Gino": { nome: "Il Tocco della Rosa Gino-PL", titoli: ["Vincitore Top Dog 2026", "Campione Estero", "Campione Italiano", "Campione Internazionale"] },
 };
+
+/* Top Dog ENCI: riquadro nella scheda del cane (e striscia in index.html). Togli questo blocco per toglierlo dalla scheda. */
+window.TOPDOG = { cane: "Gino", titolo: "★ Vincitore Top Dog 2026", dettaglio: "Chihuahua a pelo lungo · 185 punti", logo: "assets/img/topdog-2026.png" };
 
 /* Copertina della scheda di ogni cane nella pagina Esposizioni (file in foto/) */
 window.COPERTINE_CANE = {

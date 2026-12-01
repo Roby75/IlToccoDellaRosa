@@ -293,7 +293,13 @@
       var titoliCane = datiCane && datiCane.titoli ? datiCane.titoli : espCane.titoli || [];
       var h1c = document.querySelector(".intestazione h1"), tc = document.getElementById("cane-titoli");
       if (h1c) h1c.textContent = titoloCane;
-      if (tc) tc.textContent = titoliCane.join(" · ");
+      var td = window.TOPDOG, conTopdog = td && td.cane === nomeCane && tc;
+      if (tc) tc.textContent = (conTopdog ? titoliCane.filter(function (t) { return t.indexOf("Top Dog") < 0; }) : titoliCane).join(" · ");
+      if (conTopdog) {
+        var boxTd = document.createElement("div"); boxTd.className = "topdog-box";
+        boxTd.innerHTML = (td.logo ? '<img src="' + esc(td.logo) + '" alt="" width="64" height="70" onerror="this.remove()">' : "") + "<p><strong>" + esc(td.titolo) + "</strong><br>" + esc(td.dettaglio) + "</p>";
+        tc.parentNode.insertBefore(boxTd, tc);
+      }
       document.title = titoloCane + " · Il Tocco della Rosa";
       var fotoCane = foto_.map(function (f, i) { return f.cane === nomeCane && f.file ? { f: f, i: i } : null; }).filter(Boolean);
       if (!fotoCane.length) html = '<figure><div class="petalo foto-vuota"><div>' + ICONA_ROSA + "Foto in arrivo</div></div></figure>";

@@ -361,3 +361,14 @@ footer.piede .fine{border-top:0;padding-top:0;margin:0;text-align:center;font-si
 /* cucciolo con video: quadrato come le foto, tutto il video visibile senza ritagli */
 .petalo.video-cucciolo{background:#1a1217;aspect-ratio:1/1;overflow:hidden}
 .petalo.video-cucciolo video{display:block;width:100%;height:100%;object-fit:contain;background:#1a1217}
+/* Top Dog: striscia in home e riquadro nella scheda del cane */
+.topdog{background:var(--rosa-soft);border-block:1px solid var(--line);padding-block:clamp(1.4rem,4vw,2.2rem)}
+.topdog .wrap{display:flex;align-items:center;gap:clamp(1rem,3vw,2rem);flex-wrap:wrap}
+.topdog-logo{width:clamp(5rem,16vw,7.5rem);height:auto;flex:none}
+.topdog-testo{flex:1 1 18rem;min-width:0}
+.topdog-testo h2{margin:.1rem 0 .4rem}
+.topdog-testo p{margin:0}
+.topdog .btn{flex:none}
+.topdog-box{display:flex;align-items:center;gap:1rem;margin:0 0 1rem;padding:1rem 1.2rem;border:1px solid var(--rosa);border-radius:1rem;background:var(--rosa-soft)}
+.topdog-box img{width:4.5rem;height:auto;flex:none}
+.topdog-box p{margin:0;line-height:1.4}

@@ -1,5 +1,8 @@
 # Registro delle pubblicazioni
 
+## v15 – 01/12/2026
+- Top Dog 2026: Gino vincitore (striscia in home, riquadro nella scheda, logo)
+
 ## v14 – 30/11/2026
 - Cuccioli: Gastone ora si chiama Hurley
 
