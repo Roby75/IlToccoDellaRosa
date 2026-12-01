@@ -1,5 +1,8 @@
 # Registro delle pubblicazioni
 
+## v17 – 01/12/2026
+- Top Dog 2026: Il Tocco della Rosa Gino vincitore (home, scheda, etichetta in Esposizioni)
+
 ## v16 – 01/12/2026
 - Tolto il Top Dog di Gino in attesa del nuovo testo
 

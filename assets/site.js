@@ -293,7 +293,13 @@
       var titoliCane = datiCane && datiCane.titoli ? datiCane.titoli : espCane.titoli || [];
       var h1c = document.querySelector(".intestazione h1"), tc = document.getElementById("cane-titoli");
       if (h1c) h1c.textContent = titoloCane;
-      if (tc) tc.textContent = titoliCane.join(" · ");
+      var td = window.TOPDOG, conTopdog = td && td.cane === nomeCane && tc;
+      if (tc) tc.textContent = (conTopdog ? titoliCane.filter(function (t) { return t.indexOf("Top Dog") < 0; }) : titoliCane).join(" · ");
+      if (conTopdog) {
+        var boxTd = document.createElement("div"); boxTd.className = "topdog-box";
+        boxTd.innerHTML = (td.logo ? '<img src="' + esc(td.logo) + '" alt="" width="64" height="70" onerror="this.remove()">' : "") + "<p><strong>" + esc(td.titolo) + "</strong><br>" + esc(td.dettaglio) + "</p>";
+        tc.parentNode.insertBefore(boxTd, tc);
+      }
       document.title = titoloCane + " · Il Tocco della Rosa";
       var fotoCane = foto_.map(function (f, i) { return f.cane === nomeCane && f.file ? { f: f, i: i } : null; }).filter(Boolean);
       if (!fotoCane.length) html = '<figure><div class="petalo foto-vuota"><div>' + ICONA_ROSA + "Foto in arrivo</div></div></figure>";
@@ -325,7 +331,7 @@
           var tt = titoliDi(n);
           var info = "<figcaption><strong>" + esc(nomeDi(n)) + "</strong>" + (tt.length ? "<br><small>" + tt.map(esc).join(" · ") + "</small>" : "") + "</figcaption>";
           if (!copC) return '<figure>' + info + '<div class="petalo foto-vuota"><div>' + ICONA_ROSA + "Foto in arrivo</div></div></figure>";
-          return '<figure class="cartella">' + info + '<a href="cane.html?cane=' + encodeURIComponent(n) + '"><div class="album"><span class="foglio f1"></span><span class="foglio f2"></span><div class="copertina-sez"><img src="foto/' + esc(copC) + '" alt="" loading="lazy"></div><span class="titolo-sez">' + esc(n) + '</span><span class="conta">Apri la scheda · ' + mie.length + " foto</span></div></a></figure>";
+          return '<figure class="cartella">' + info + '<a href="cane.html?cane=' + encodeURIComponent(n) + '"><div class="album"><span class="foglio f1"></span><span class="foglio f2"></span><div class="copertina-sez"><img src="foto/' + esc(copC) + '" alt="" loading="lazy"></div>' + (window.TOPDOG && window.TOPDOG.cane === n ? '<span class="pill-topdog">★ Top Dog ' + esc(window.TOPDOG.anno) + "</span>" : "") + '<span class="titolo-sez">' + esc(n) + '</span><span class="conta">Apri la scheda · ' + mie.length + " foto</span></div></a></figure>";
         }).join("");
         var senza = qui.filter(function (x) { return !x.f.cane; });
         if (senza.length) html += senza.map(function (x) { return voce(x.f, x.i); }).join("");
