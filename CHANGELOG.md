@@ -1,5 +1,8 @@
 # Registro delle pubblicazioni
 
+## v18 – 01/12/2026
+- Top Dog: nomi completi ENCI (Gino-PL, figlio di Lind Rose-PL e Kotaro-PL Dogydotchi)
+
 ## v17 – 01/12/2026
 - Top Dog 2026: Il Tocco della Rosa Gino vincitore (home, scheda, etichetta in Esposizioni)
 

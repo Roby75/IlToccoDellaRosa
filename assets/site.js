@@ -297,7 +297,7 @@
       if (tc) tc.textContent = (conTopdog ? titoliCane.filter(function (t) { return t.indexOf("Top Dog") < 0; }) : titoliCane).join(" · ");
       if (conTopdog) {
         var boxTd = document.createElement("div"); boxTd.className = "topdog-box";
-        boxTd.innerHTML = (td.logo ? '<img src="' + esc(td.logo) + '" alt="" width="64" height="70" onerror="this.remove()">' : "") + "<p><strong>" + esc(td.titolo) + "</strong><br>" + esc(td.dettaglio) + "</p>";
+        boxTd.innerHTML = (td.logo ? '<img src="' + esc(td.logo) + '" alt="" width="64" height="70" onerror="this.remove()">' : "") + "<p><strong>" + esc(td.titolo).replace(/Gino-PL/g, '<span class="nb">Gino-PL</span>') + "</strong><br>" + esc(td.dettaglio).replace(/(Lind Rose-PL|Kotaro-PL Dogydotchi)/g, '<span class="nb">$1</span>') + "</p>";
         tc.parentNode.insertBefore(boxTd, tc);
       }
       document.title = titoloCane + " · Il Tocco della Rosa";

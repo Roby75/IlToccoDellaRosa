@@ -89,7 +89,7 @@ window.ESPOSITORI = {
 };
 
 /* Top Dog ENCI: riquadro nella scheda del cane (e striscia in index.html). Togli questo blocco per toglierlo dalla scheda. */
-window.TOPDOG = { cane: "Gino", anno: 2026, titolo: "★ Il Tocco della Rosa Gino, vincitore Top Dog 2026", dettaglio: "Chihuahua a pelo lungo · 185 punti", logo: "assets/img/topdog-2026.png" };
+window.TOPDOG = { cane: "Gino", anno: 2026, titolo: "★ Il Tocco della Rosa Gino-PL, vincitore Top Dog 2026", dettaglio: "Chihuahua a pelo lungo · 185 punti · figlio di Lind Rose-PL e Kotaro-PL Dogydotchi", logo: "assets/img/topdog-2026.png" };
 
 /* Copertina della scheda di ogni cane nella pagina Esposizioni (file in foto/) */
 window.COPERTINE_CANE = {
