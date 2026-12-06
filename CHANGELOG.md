@@ -1,5 +1,8 @@
 # Registro delle pubblicazioni
 
+## v24 – 06/12/2026
+- Lia: nome come in ENCI con -PL (Love Story-PL Dogydotchi) nella pagina I nostri cani e nella storia
+
 ## v23 – 06/12/2026
 - Cuccioli: nomi come in ENCI con il suffisso -PL (Hurley-PL e Bia la Sfida della Magia-PL; titolo scheda di Lia: Love Story-PL Dogydotchi, padre B.B. King-PL)
 
