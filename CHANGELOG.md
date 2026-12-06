@@ -1,5 +1,8 @@
 # Registro delle pubblicazioni
 
+## v27 – 06/12/2026
+- I nostri cani e la storia: nomi dei cani adulti e dei loro genitori allineati a ENCI (letti dal registro il 06/12/2026), con -PL/-PC e i titoli nel nome (TH.CH., NUCH)
+
 ## v26 – 06/12/2026
 - Modulo contatti: nuovo campo obbligatorio "Città di provenienza" (arriva nell'email e nella colonna Città dello Sheet Richieste; script Google aggiornato alla versione 2). Bia e King con -PL anche nella pagina I nostri cani e nella storia.
 
