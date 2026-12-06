@@ -161,7 +161,7 @@
     if (c.titoli && c.titoli.length) righe += "<dt>Titoli</dt><dd>" + c.titoli.map(esc).join("<br>") + "</dd>";
     var stato = c.stato ? '<span class="etichetta ' + (c.stato === "Disponibile" ? "ok" : c.stato === "Prenotato" ? "pr" : c.stato === "Non disponibile" ? "nd" : "") + '">' + esc(c.stato) + "</span>" : "";
     return '<article class="cane">' + (c.video ? videoCucciolo(c) : foto(c.foto, c.nome)) +(c.credito ? '<p class="credito">' + esc(c.credito) + "</p>" : "") + (c.didascalia ? '<p class="credito">' + esc(c.didascalia) + "</p>" : "") +
-      '<div class="corpo"><div class="etichette"><span class="etichetta ' + (c.sesso === "F" ? "f" : "m") + '">' + sesso + "</span>" +
+      '<div class="corpo"><div class="etichette">' + (c.sesso ? '<span class="etichetta ' + (c.sesso === "F" ? "f" : "m") + '">' + sesso + "</span>" : "") +
       (pelo ? '<span class="etichetta">' + pelo + "</span>" : "") + stato + "</div>" +
       "<h3>" + esc(c.pedigree || c.nome || "Cucciolo") + "</h3>" + (c.pedigree ? '<p class="detto">' + (c.sesso === "F" ? "detta " : "detto ") + esc(c.nome) + "</p>" : "") + "<dl>" + righe + "</dl>" +
       (c.nota ? '<p class="nota">' + esc(c.nota) + "</p>" : "") +

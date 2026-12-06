@@ -1,5 +1,8 @@
 # Registro delle pubblicazioni
 
+## v21 – 06/12/2026
+- Cuccioli: nuova scheda "Lia ed i suoi bambini" con la foto di Lia e i suoi cuccioli (foto/cuccioli/lia-bambini-1.jpg)
+
 ## v20 – 06/12/2026
 - Natale: fiocchi di neve nel banner (al posto dei petali) e cumuli di neve su pulsanti, foto e icone della sola home. Per toglierli: neve: false in assets/config.js
 
