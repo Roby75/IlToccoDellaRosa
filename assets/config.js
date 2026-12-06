@@ -18,7 +18,8 @@ window.SITO = {
   // Indirizzo dello script Google che copia le richieste del modulo nello Sheet "Richieste". Vuoto = disattivato.
   sheetUrl: "https://script.google.com/macros/s/AKfycbxnvWvZ6TGOqIbzC4_fW-9GFZonx7jUSl3yUxcbUFhY-C1Q9pbJI7B9BHEC-HgCRNe4ww/exec",
   // Foto di copertina della home: nome del file nella cartella foto/ (es. "copertina.jpg").
-  copertina: "copertina-cani.jpg",
+  // Natale 2026: foto natalizia. Dopo le feste rimettere "copertina-cani.jpg".
+  copertina: "copertina-natale-2026.jpg",
   // Foto panoramica nel banner sopra il menu, in tutte le pagine: nome del file nella cartella foto/ (es. "panoramica.jpg").
   bannerCani: "",
   // Banner animato sopra il menu: foto nella cartella foto/banner/ (almeno 3). Se la lista è vuota si usa bannerCani.

@@ -1,5 +1,8 @@
 # Registro delle pubblicazioni
 
+## v19 – 06/12/2026
+- Home: foto di copertina natalizia (copertina-natale-2026.jpg). Dopo le feste rimettere copertina-cani.jpg in assets/config.js
+
 ## v18 – 01/12/2026
 - Top Dog: nomi completi ENCI (Gino-PL, figlio di Lind Rose-PL e Kotaro-PL Dogydotchi)
 
