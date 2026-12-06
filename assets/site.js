@@ -421,7 +421,7 @@
       if (!form.reportValidity()) return;
       var d = new FormData(form);
       if (d.get("botcheck")) return;
-      var riepilogo = "Nome: " + d.get("nome") + "\nTelefono: " + (d.get("telefono") || "-") + "\nEmail: " + d.get("email") +
+      var riepilogo = "Nome: " + d.get("nome") + "\nTelefono: " + (d.get("telefono") || "-") + "\nEmail: " + d.get("email") + "\nCittà: " + (d.get("citta") || "-") +
         "\nInteresse: " + (d.get("interesse") || "-") + "\nPelo preferito: " + (d.get("pelo") || "indifferente") + "\n\n" + d.get("messaggio");
       if (!S.web3formsKey) {
         var l = waLink("Ciao, vi scrivo dal sito.\n\n" + riepilogo);
@@ -433,7 +433,7 @@
       if (S.sheetUrl) {
         try {
           var r = new URLSearchParams();
-          ["nome", "telefono", "email", "interesse", "pelo", "messaggio"].forEach(function (k) { r.append(k, d.get(k) || ""); });
+          ["nome", "telefono", "email", "citta", "interesse", "pelo", "messaggio"].forEach(function (k) { r.append(k, d.get(k) || ""); });
           fetch(S.sheetUrl, { method: "POST", body: r, mode: "no-cors", keepalive: true }).catch(function () {});
         } catch (x) {}
       }

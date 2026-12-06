@@ -47,8 +47,9 @@ test("ogni cane ha nome, pedigree, sesso e una foto che esiste", () => {
   const errori = [];
   for (const c of [...CANI, ...CUCCIOLI]) {
     if (!c.nome) errori.push("cane senza nome");
-    if (!c.pedigree) errori.push(c.nome + ": manca il nome da pedigree");
-    if (!["F", "M"].includes(c.sesso)) errori.push(c.nome + ": sesso non valido");
+    // le schede "cucciolata" (una scheda per tutti i cuccioli di una madre, flag cucciolata: true) non hanno pedigree né sesso propri
+    if (!c.cucciolata && !c.pedigree) errori.push(c.nome + ": manca il nome da pedigree");
+    if (!c.cucciolata && !["F", "M"].includes(c.sesso)) errori.push(c.nome + ": sesso non valido");
     const foto = comeLista(c.foto);
     if (!foto.length) errori.push(c.nome + ": manca la foto");
     for (const f of foto) if (!esiste(f)) errori.push(c.nome + ": foto mancante foto/" + f);

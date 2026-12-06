@@ -1,5 +1,8 @@
 # Registro delle pubblicazioni
 
+## v26 – 06/12/2026
+- Modulo contatti: nuovo campo obbligatorio "Città di provenienza" (arriva nell'email e nella colonna Città dello Sheet Richieste; script Google aggiornato alla versione 2). Bia e King con -PL anche nella pagina I nostri cani e nella storia.
+
 ## v25 – 06/12/2026
 - Lia, genitori come in ENCI: Breakfast at Tiffany's-PL Dogydotchi e Benrich's Inspire to Love TH.CH.
 
