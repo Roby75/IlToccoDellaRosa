@@ -1,5 +1,8 @@
 # Registro delle pubblicazioni
 
+## v22 – 06/12/2026
+- Cuccioli: il titolo della scheda di Lia ora è il nome da pedigree (Love Story Dogydotchi)
+
 ## v21 – 06/12/2026
 - Cuccioli: nuova scheda "Lia ed i suoi bambini" con la foto di Lia e i suoi cuccioli (foto/cuccioli/lia-bambini-1.jpg)
 
