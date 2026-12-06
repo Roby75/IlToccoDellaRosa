@@ -1,5 +1,8 @@
 # Registro delle pubblicazioni
 
+## v25 – 06/12/2026
+- Lia, genitori come in ENCI: Breakfast at Tiffany's-PL Dogydotchi e Benrich's Inspire to Love TH.CH.
+
 ## v24 – 06/12/2026
 - Lia: nome come in ENCI con -PL (Love Story-PL Dogydotchi) nella pagina I nostri cani e nella storia
 
