@@ -43,6 +43,8 @@
     a.textContent = "@" + S.instagram;
     el.hidden = false;
   });
+  // Natale: cumuli di neve sugli oggetti della sola home (la home è l'unica pagina con la sezione "apertura")
+  if (S.neve && document.querySelector(".apertura")) document.documentElement.classList.add("neve-on");
   document.querySelectorAll("[data-banner-cani]").forEach(function (el) {
     var F = S.bannerFoto || [];
     if (F.length >= 3) { bannerAnimato(el, F); return; }
@@ -184,7 +186,17 @@
       return '<figure class="bn-carta bn-c' + k + '"><img src="' + src(fotoCarta(k, 0)) + '" alt=""><img src="' + src(fotoCarta(k, 0)) + '" alt="" class="bn-next"></figure>';
     }).join("");
     var petali = "";
-    for (var p = 0; p < 14; p++) petali += '<i style="left:' + Math.round(Math.random() * 100) + "%;animation-delay:" + (Math.random() * 9).toFixed(1) + "s;animation-duration:" + (7 + Math.random() * 6).toFixed(1) + 's"></i>';
+    if (S.neve) {
+      // fiocchi di neve (Natale): meno fiocchi sul telefono
+      var nFiocchi = window.innerWidth < 640 ? 22 : 42;
+      for (var q = 0; q < nFiocchi; q++) {
+        var misura = (3.5 + Math.random() * 6).toFixed(1);
+        petali += '<i style="left:' + (Math.random() * 100).toFixed(1) + "%;width:" + misura + "px;height:" + misura + "px;opacity:" + (0.55 + Math.random() * 0.4).toFixed(2) + ";animation-delay:-" + (Math.random() * 10).toFixed(1) + "s;animation-duration:" + (6 + Math.random() * 6).toFixed(1) + 's"></i>';
+      }
+    } else {
+      for (var p = 0; p < 14; p++) petali += '<i style="left:' + Math.round(Math.random() * 100) + "%;animation-delay:" + (Math.random() * 9).toFixed(1) + "s;animation-duration:" + (7 + Math.random() * 6).toFixed(1) + 's"></i>';
+    }
+    if (S.neve) el.classList.add("bn-neve");
     el.classList.add("bn");
     el.setAttribute("role", "img");
     el.setAttribute("aria-label", "Foto dei Chihuahua dell'allevamento Il Tocco della Rosa");

@@ -1,5 +1,8 @@
 # Registro delle pubblicazioni
 
+## v20 – 06/12/2026
+- Natale: fiocchi di neve nel banner (al posto dei petali) e cumuli di neve su pulsanti, foto e icone della sola home. Per toglierli: neve: false in assets/config.js
+
 ## v19 – 06/12/2026
 - Home: foto di copertina natalizia (copertina-natale-2026.jpg). Dopo le feste rimettere copertina-cani.jpg in assets/config.js
 

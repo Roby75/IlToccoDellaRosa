@@ -20,6 +20,9 @@ window.SITO = {
   // Foto di copertina della home: nome del file nella cartella foto/ (es. "copertina.jpg").
   // Natale 2026: foto natalizia. Dopo le feste rimettere "copertina-cani.jpg".
   copertina: "copertina-natale-2026.jpg",
+  // Natale 2026: neve che cade nel banner (al posto dei petali) e cumuli di neve sugli oggetti della home.
+  // Dopo le feste mettere false: tornano i petali e spariscono i cumuli.
+  neve: true,
   // Foto panoramica nel banner sopra il menu, in tutte le pagine: nome del file nella cartella foto/ (es. "panoramica.jpg").
   bannerCani: "",
   // Banner animato sopra il menu: foto nella cartella foto/banner/ (almeno 3). Se la lista è vuota si usa bannerCani.

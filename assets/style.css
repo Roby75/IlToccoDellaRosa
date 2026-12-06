@@ -286,6 +286,18 @@ footer.piede .fine{grid-column:1/-1;color:var(--muted);border-top:1px solid var(
 .bn-petali i{position:absolute;top:-10%;width:14px;height:10px;border-radius:70% 0 70% 0;background:linear-gradient(135deg,#f6b6c8,#e47fa0);opacity:.4;animation:bn-cade linear infinite}
 @keyframes bn-cade{0%{transform:translate(0,0) rotate(0)}100%{transform:translate(60px,var(--h,26rem)) rotate(540deg);opacity:0}}
 @media (prefers-reduced-motion:reduce){.bn-bg,.bn-carta,.bn-petali i{animation:none}.bn-petali{display:none}}
+/* NATALE: neve nel banner (config neve: true). Per toglierla: neve: false in assets/config.js */
+.bn-neve .bn-petali i{top:-6%;border-radius:50%;background:#fff;box-shadow:0 0 4px 1px rgba(255,255,255,.7);animation-name:bn-neve-cade;animation-timing-function:linear}
+@keyframes bn-neve-cade{0%{transform:translate(0,0)}25%{transform:translate(10px,4rem)}50%{transform:translate(-8px,8rem)}75%{transform:translate(9px,12rem)}100%{transform:translate(0,16rem);opacity:0}}
+/* NATALE: cumuli di neve sugli oggetti della sola home (classe neve-on messa da site.js) */
+.neve-on .apertura .btn,.neve-on .topdog .btn,.neve-on .sezione .btn,.neve-on .punto .segno,.neve-on [data-copertina],.neve-on .topdog-foto{position:relative}
+.neve-on .apertura .btn::before,.neve-on .topdog .btn::before,.neve-on .sezione .btn::before,.neve-on .punto .segno::before,.neve-on [data-copertina]::before,.neve-on .topdog-foto::before{content:"";position:absolute;pointer-events:none;z-index:3;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 14' preserveAspectRatio='none'%3E%3Cpath fill='white' d='M0 14 C0 11 3 9 7 9 C10 9 11 6 15 5 C19 4 21 7 25 6 C29 5 30 2 36 2 C42 2 43 5 47 4 C51 3 53 0 60 0 C67 0 68 4 73 4 C78 4 79 7 84 7 C89 7 90 9 94 10 C98 11 100 12 100 14 Z'/%3E%3C/svg%3E") center bottom/100% 100% no-repeat;filter:drop-shadow(0 1px 1px rgba(80,100,135,.55))}
+/* pulsanti: montagnette di neve che poggiano sul bordo alto */
+.neve-on .apertura .btn::before,.neve-on .topdog .btn::before,.neve-on .sezione .btn::before{left:14%;right:14%;top:-11px;height:14px}
+/* icone tonde dei punti: cumulo piccolo in cima al cerchio */
+.neve-on .punto .segno::before{left:22%;right:22%;top:-6px;height:9px}
+/* foto: cumulo che poggia sul bordo alto, lontano dagli angoli arrotondati */
+.neve-on [data-copertina]::before,.neve-on .topdog-foto::before{left:16%;right:16%;top:-13px;height:17px}
 /* modulo a tutta pagina (contatti.html?modulo) */
 .torna-contatti{display:none}
 .solo-modulo .recapiti,.solo-modulo .intestazione .lead,.solo-modulo .piede{display:none}
