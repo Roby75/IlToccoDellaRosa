@@ -1,6 +1,6 @@
 # Registro delle pubblicazioni
 
-## v26 – 07/12/2026
+## v28 – 07/12/2026
 - Pippo: aggiunta una terza foto nel carosello.
 
 ## v27 – 06/12/2026
