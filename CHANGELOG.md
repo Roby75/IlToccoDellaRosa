@@ -1,5 +1,8 @@
 # Registro delle pubblicazioni
 
+## v26 – 07/12/2026
+- Pippo: aggiunta una terza foto nel carosello.
+
 ## v27 – 06/12/2026
 - I nostri cani e la storia: nomi dei cani adulti e dei loro genitori allineati a ENCI (letti dal registro il 06/12/2026), con -PL/-PC e i titoli nel nome (TH.CH., NUCH)
 
