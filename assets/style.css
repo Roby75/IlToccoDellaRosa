@@ -307,6 +307,12 @@ footer.piede .fine{grid-column:1/-1;color:var(--muted);border-top:1px solid var(
 /* video TikTok in galleria */
 .galleria .video-tt{aspect-ratio:9/16;border-radius:1rem;overflow:hidden;background:#000}
 .galleria .video-tt iframe{display:block;width:100%;height:100%;border:0}
+.galleria .video-tt-chiuso{display:flex;align-items:center;justify-content:center;text-align:center;padding:1.2rem;color:#f3e8ee}
+.galleria .video-tt-box{display:flex;flex-direction:column;align-items:center;gap:.9rem}
+.galleria .video-tt-t{margin:0;font-weight:700;font-size:1.1rem}
+.galleria .video-tt-n{margin:0;font-size:.85rem;line-height:1.4;opacity:.85}
+.galleria .video-tt-chiuso .btn{display:inline-flex;padding:.8rem 1.3rem;border:2px solid #fff;border-radius:2rem;color:#fff;background:transparent}
+.galleria .video-tt-chiuso .btn:hover{background:rgba(255,255,255,.15)}
 .galleria{align-items:start}
 .galleria .cartella a{display:block;text-decoration:none;color:inherit}
 .album{position:relative;padding:.6rem .6rem 0 0}

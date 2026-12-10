@@ -1,5 +1,8 @@
 # Registro delle pubblicazioni
 
+## v29 – 10/12/2026
+- Privacy: il video TikTok della Galleria parte solo se il visitatore preme Guarda il video (prima caricava TikTok da solo); informativa aggiornata con la copia della richiesta su Google Sheets, la città e il video TikTok
+
 ## v28 – 07/12/2026
 - Pippo: aggiunta una terza foto nel carosello.
 

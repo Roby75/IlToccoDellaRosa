@@ -274,7 +274,7 @@
     var foto_ = window.GALLERIA || [];
     var sezioni = ["Nati da noi", "Vita in allevamento", "Le famiglie dei nostri cuccioli", "Esposizioni"];
     var voce = function (f, i) {
-      if (f.tiktok) return '<figure class="video"><div class="video-tt"><iframe src="https://www.tiktok.com/player/v1/' + esc(f.tiktok) + '?rel=0" title="' + esc(f.testo || "Video TikTok") + '" allow="fullscreen; encrypted-media; picture-in-picture" loading="lazy"></iframe></div>' +
+      if (f.tiktok) return '<figure class="video"><div class="video-tt video-tt-chiuso" data-tiktok="' + esc(f.tiktok) + '" data-titolo="' + esc(f.testo || "Video TikTok") + '"><div class="video-tt-box"><p class="video-tt-t">Video di TikTok</p><button type="button" class="btn video-tt-btn">Guarda il video</button><p class="video-tt-n">Il video parte da TikTok solo se lo scegli tu: TikTok può usare cookie e vedere il tuo indirizzo IP.</p></div></div>' +
         (f.testo ? "<figcaption>" + esc(f.testo) + "</figcaption>" : "") + "</figure>";
       return '<figure><button type="button" data-i="' + i + '" aria-label="Ingrandisci: ' + esc(f.testo) + '"><div class="petalo"><img src="foto/' + esc(f.file) + '" alt="' + esc(f.testo) + '" loading="lazy"></div></button>' +
           (f.testo ? "<figcaption>" + esc(f.testo) + "</figcaption>" : "") + "</figure>";
@@ -386,6 +386,16 @@
     gal.querySelectorAll(".copertina-sez").forEach(function (cs) {
       var gi = cs.querySelectorAll("img.giro"); if (gi.length < 2 || window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
       var n = 0; setInterval(function () { gi[n].classList.remove("on"); n = (n + 1) % gi.length; gi[n].classList.add("on"); }, 900);
+    });
+    // il video di TikTok si carica solo quando il visitatore preme "Guarda il video" (privacy: prima TikTok non viene contattato)
+    gal.addEventListener("click", function (e) {
+      var bt = e.target.closest(".video-tt-btn"); if (!bt) return;
+      var box = bt.closest(".video-tt"); if (!box || !box.getAttribute("data-tiktok")) return;
+      var fr = document.createElement("iframe");
+      fr.src = "https://www.tiktok.com/player/v1/" + encodeURIComponent(box.getAttribute("data-tiktok")) + "?rel=0";
+      fr.title = box.getAttribute("data-titolo") || "Video TikTok";
+      fr.setAttribute("allow", "fullscreen; encrypted-media; picture-in-picture");
+      box.classList.remove("video-tt-chiuso"); box.textContent = ""; box.appendChild(fr);
     });
     gal.addEventListener("click", function (e) {
         var b = e.target.closest("button[data-i]"); if (!b) return;
