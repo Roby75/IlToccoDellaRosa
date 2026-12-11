@@ -126,6 +126,9 @@ main{display:block}
 .cane{background:var(--surface);border:1px solid var(--line);border-radius:1rem;overflow:hidden;display:grid;grid-template-rows:auto 1fr}
 .cane .petalo{border-radius:0;aspect-ratio:1/1}
 @media (max-width:30rem){.cane .petalo{aspect-ratio:4/3}}
+/* schede cani e cuccioli: la foto si vede sempre intera, senza ritagli (v30) */
+.cane .petalo{background:#1a1217}
+.cane .petalo img,.cane .petalo.giostra img.giro{object-fit:contain}
 .cane .corpo{padding:1rem 1.1rem 1.2rem;display:grid;gap:.45rem;align-content:start}
 .cane h3{font-size:1.7rem}
 .etichette{display:flex;flex-wrap:wrap;gap:.35rem}

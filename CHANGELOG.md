@@ -1,5 +1,7 @@
 # Registro delle pubblicazioni
 
+## v30 – 11/12/2026
+- Schede dei cani e dei cuccioli: la foto si vede sempre intera nel riquadro (prima veniva ritagliata e a Pippo spariva la testa).
 ## v29 – 10/12/2026
 - Privacy: il video TikTok della Galleria parte solo se il visitatore preme Guarda il video (prima caricava TikTok da solo); informativa aggiornata con la copia della richiesta su Google Sheets, la città e il video TikTok
 
