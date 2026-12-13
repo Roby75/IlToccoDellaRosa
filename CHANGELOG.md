@@ -1,5 +1,8 @@
 # Registro delle pubblicazioni
 
+## v32 – 13/12/2026
+- I nostri cani: le schede con più foto ora le fanno davvero girare (prima il carosello partiva solo nella pagina Cuccioli, quindi di King si vedeva solo la prima foto).
+
 ## v31 – 13/12/2026
 - B.B. King: nella sua scheda in I nostri cani ora le foto sono due e si alternano (aggiunta la foto con il fiocco rosso).
 

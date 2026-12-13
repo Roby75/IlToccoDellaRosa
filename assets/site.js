@@ -60,6 +60,7 @@
 
   /* animazioni: alone e petali che seguono il mouse, schede che si inclinano, sezioni che entrano */
   var movimento = !window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  var giri = []; // carosello delle schede con più foto (vedi giraFoto)
   var mouse = window.matchMedia("(hover: hover) and (pointer: fine)").matches;
   var ap = document.querySelector("main > section:first-child");
   if (ap && movimento) {
@@ -229,6 +230,7 @@
       });
       gCani.innerHTML = lista.map(function (c) { return scheda(c, false); }).join("") || '<p class="muted">Nessun cane per questo filtro.</p>';
       animaSchede();
+      giraFoto();
     };
     document.querySelectorAll(".filtri button").forEach(function (b) {
       b.addEventListener("click", function () {
@@ -246,12 +248,14 @@
   }
 
   /* schede con più foto: cambio a dissolvenza ogni 3 secondi (fermo se è attivo "riduci movimento") */
+  // (v31) usata anche in "I nostri cani": a ogni nuovo disegno delle schede (filtri) i giri vecchi si fermano e ripartono sulle schede nuove (la lista "giri" è dichiarata in alto, vicino a "movimento")
   function giraFoto() {
+    giri.forEach(clearInterval); giri = [];
     if (!movimento) return;
     document.querySelectorAll(".giostra").forEach(function (g) {
       var gi = g.querySelectorAll("img.giro"), n = 0;
       if (gi.length < 2) return;
-      setInterval(function () { gi[n].classList.remove("on"); n = (n + 1) % gi.length; gi[n].classList.add("on"); }, 3000);
+      giri.push(setInterval(function () { gi[n].classList.remove("on"); n = (n + 1) % gi.length; gi[n].classList.add("on"); }, 3000));
     });
   }
 
