@@ -1,5 +1,8 @@
 # Registro delle pubblicazioni
 
+## v33 – 19/12/2026
+- I nostri cani: nella scheda di King, tra i test sanitari, è comparsa la visita cardiologica con eco-doppler (esito: nella norma).
+
 ## v32 – 13/12/2026
 - I nostri cani: le schede con più foto ora le fanno davvero girare (prima il carosello partiva solo nella pagina Cuccioli, quindi di King si vedeva solo la prima foto).
 
