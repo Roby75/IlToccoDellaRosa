@@ -1,5 +1,8 @@
 # Registro delle pubblicazioni
 
+## v34 – 19/12/2026
+- Scheda di King, test sanitari: "Visita cardiologica (eco-doppler): Nella norma" diventa "Certificazione del cuore: Nessun problema" (richiesta di Roberto).
+
 ## v33 – 19/12/2026
 - I nostri cani: nella scheda di King, tra i test sanitari, è comparsa la visita cardiologica con eco-doppler (esito: nella norma).
 
