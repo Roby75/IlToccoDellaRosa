@@ -1,5 +1,8 @@
 # Registro delle pubblicazioni
 
+## v40 – 20/12/2026
+- Schede con foto e video (Harley): prima si vedeva solo il video. Ora le foto girano e il video è l'ultimo della giostra (parte da solo, muto, e la giostra aspetta che finisca). Un tocco sulla foto passa alla successiva, anche con "riduci movimento" attivo.
+
 ## v39 – 20/12/2026
 - Harley: nome pedigree "Il Tocco della Rosa Harley Davidson-PL" (aggiunto -PL, Roberto).
 

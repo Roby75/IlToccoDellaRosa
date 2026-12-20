@@ -149,6 +149,14 @@
   function videoCucciolo(c) {
     return '<div class="petalo video-cucciolo"><video src="foto/' + esc(c.video) + '" controls muted playsinline preload="metadata" aria-label="Video di ' + esc(c.nome) + '"></video></div>';
   }
+  // (v40) foto e video insieme: le foto girano come sempre, il video è l'ultimo della giostra
+  function fotoEVideo(c) {
+    var ff = Array.isArray(c.foto) ? c.foto : (c.foto ? [c.foto] : []);
+    if (!c.video) return foto(c.foto, c.nome);
+    if (!ff.length) return videoCucciolo(c);
+    return '<div class="petalo giostra con-video">' + ff.map(function (f, i) { return '<img class="giro' + (i ? "" : " on") + '" src="foto/' + esc(f) + '" alt="' + esc(c.nome) + '" loading="lazy">'; }).join("") +
+      '<video class="giro" src="foto/' + esc(c.video) + '" controls muted playsinline preload="metadata" aria-label="Video di ' + esc(c.nome) + '"></video></div>';
+  }
   function scheda(c, cucciolo) {
     var pelo = c.pelo === "PC" ? "Pelo corto" : c.pelo === "PL" ? "Pelo lungo" : "";
     var sesso = c.sesso === "F" ? (cucciolo ? "Femmina" : "Fattrice") : (cucciolo ? "Maschio" : "Stallone");
@@ -161,7 +169,7 @@
     if (c.dna) righe += "<dt>DNA</dt><dd>Depositato ENCI</dd>";
     if (c.titoli && c.titoli.length) righe += "<dt>Titoli</dt><dd>" + c.titoli.map(esc).join("<br>") + "</dd>";
     var stato = c.stato ? '<span class="etichetta ' + (c.stato === "Disponibile" ? "ok" : c.stato === "Prenotato" ? "pr" : c.stato === "Non disponibile" ? "nd" : "") + '">' + esc(c.stato) + "</span>" : "";
-    return '<article class="cane">' + (c.video ? videoCucciolo(c) : foto(c.foto, c.nome)) +(c.credito ? '<p class="credito">' + esc(c.credito) + "</p>" : "") + (c.didascalia ? '<p class="credito">' + esc(c.didascalia) + "</p>" : "") +
+    return '<article class="cane">' + fotoEVideo(c) +(c.credito ? '<p class="credito">' + esc(c.credito) + "</p>" : "") + (c.didascalia ? '<p class="credito">' + esc(c.didascalia) + "</p>" : "") +
       '<div class="corpo"><div class="etichette">' + (c.sesso ? '<span class="etichetta ' + (c.sesso === "F" ? "f" : "m") + '">' + sesso + "</span>" : "") +
       (pelo ? '<span class="etichetta">' + pelo + "</span>" : "") + stato + "</div>" +
       "<h3>" + esc(c.pedigree || c.nome || "Cucciolo") + "</h3>" + (c.pedigree ? '<p class="detto">' + (c.sesso === "F" ? "detta " : "detto ") + esc(c.nome) + "</p>" : "") + "<dl>" + righe + "</dl>" +
@@ -249,13 +257,23 @@
 
   /* schede con più foto: cambio a dissolvenza ogni 3 secondi (fermo se è attivo "riduci movimento") */
   // (v31) usata anche in "I nostri cani": a ogni nuovo disegno delle schede (filtri) i giri vecchi si fermano e ripartono sulle schede nuove (la lista "giri" è dichiarata in alto, vicino a "movimento")
+  // (v40) un tocco sulla foto passa alla successiva (serve anche con "riduci movimento", dove la giostra è ferma)
+  function avantiGiostra(g, daSola) {
+    var gi = g.querySelectorAll(".giro"); if (gi.length < 2) return;
+    var n = 0; gi.forEach(function (e, i) { if (e.classList.contains("on")) n = i; });
+    // sul video la giostra automatica aspetta che finisca (o che il visitatore lo fermi)
+    if (daSola && gi[n].tagName === "VIDEO" && !gi[n].paused && !gi[n].ended) return;
+    if (gi[n].tagName === "VIDEO") { try { gi[n].pause(); } catch (e) {} }
+    gi[n].classList.remove("on"); n = (n + 1) % gi.length; gi[n].classList.add("on");
+    if (gi[n].tagName === "VIDEO" && daSola) { try { gi[n].currentTime = 0; var pr = gi[n].play(); if (pr && pr.catch) pr.catch(function () {}); } catch (e) {} }
+  }
   function giraFoto() {
     giri.forEach(clearInterval); giri = [];
-    if (!movimento) return;
     document.querySelectorAll(".giostra").forEach(function (g) {
-      var gi = g.querySelectorAll("img.giro"), n = 0;
-      if (gi.length < 2) return;
-      giri.push(setInterval(function () { gi[n].classList.remove("on"); n = (n + 1) % gi.length; gi[n].classList.add("on"); }, 3000));
+      if (g.querySelectorAll(".giro").length < 2) return;
+      if (!g.dataset.tocco) { g.dataset.tocco = "1"; g.style.cursor = "pointer";
+        g.addEventListener("click", function (e) { if (e.target.tagName !== "VIDEO") avantiGiostra(g, false); }); }
+      if (movimento) giri.push(setInterval(function () { avantiGiostra(g, true); }, 3000));
     });
   }
 
