@@ -1,5 +1,8 @@
 # Registro delle pubblicazioni
 
+## v35 – 20/12/2026
+- Pagina Cuccioli, Pippo: aggiunte 3 foto di Natale (mandate da Rosa), messe per prime; le 3 foto di prima restano dopo.
+
 ## v34 – 19/12/2026
 - Scheda di King, test sanitari: "Visita cardiologica (eco-doppler): Nella norma" diventa "Certificazione del cuore: Nessun problema" (richiesta di Roberto).
 
