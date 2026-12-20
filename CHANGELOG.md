@@ -1,5 +1,8 @@
 # Registro delle pubblicazioni
 
+## v36 – 20/12/2026
+- Pagina Cuccioli: Pippo, Hurley e i cuccioli di Lia (tre maschietti PL, due tricolore e uno cioccolato) passano a "Disponibile" (richiesta di Roberto). Il box della lista d'attesa ora non si vede.
+
 ## v35 – 20/12/2026
 - Pagina Cuccioli, Pippo: aggiunte 3 foto di Natale (mandate da Rosa), messe per prime; le 3 foto di prima restano dopo.
 
