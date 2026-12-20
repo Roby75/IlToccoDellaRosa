@@ -1,5 +1,8 @@
 # Registro delle pubblicazioni
 
+## v39 – 20/12/2026
+- Harley: nome pedigree "Il Tocco della Rosa Harley Davidson-PL" (aggiunto -PL, Roberto).
+
 ## v38 – 20/12/2026
 - Pagina Cuccioli: Hurley diventa Harley (nome definitivo; pedigree "Il Tocco della Rosa Harley Davidson") e ha 4 foto di Natale nuove, messe per prime; la foto e il video di prima restano. Resta "Non disponibile".
 
