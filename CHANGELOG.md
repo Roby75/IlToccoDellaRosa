@@ -1,5 +1,8 @@
 # Registro delle pubblicazioni
 
+## v42 – 30/12/2026
+- Pippo: aggiunte 2 foto nuove.
+
 ## v41 – 25/12/2026
 - Cuccioli di Lia: nel testo il terzo maschietto ora è "tricolore cioccolato".
 
